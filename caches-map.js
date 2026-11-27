@@ -421,7 +421,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_106.PNG",
-		"43265f29174b3373"
+		"e49e218428cfe349"
 	],
 	[
 		"images/cards_ja/CARDS_107.PNG",
@@ -573,11 +573,11 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_144.PNG",
-		"95b33b78418ae2b0"
+		"74cdf55765569d5b"
 	],
 	[
 		"images/cards_ja/CARDS_145.PNG",
-		"ed15605349f635b8"
+		"9b0bcaf55c2f1b29"
 	],
 	[
 		"images/cards_en/CARDS_001.PNG",
