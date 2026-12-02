@@ -2021,7 +2021,7 @@ const cachesMap = new Map([
 	],
 	[
 		"library/html2canvas.min.js",
-		"d04ff920d05d3c99"
+		"d3238db1df741c5b"
 	],
 	[
 		"library/zxing.umd.min.js",
