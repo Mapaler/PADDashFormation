@@ -1848,18 +1848,18 @@ function tIf_Effect(leader1id, leader2id, leader1id_original,leader2id_original,
 			effect.poisonNoEffect = true;
 			break;
 		}
-		case 86: //L强化
-		case 104: //水串
-		case 105: //木串
+		case 86:	//L强化
+		case 104:	//水串
+		case 105: 	//木串
 		case 108:	//火串
 		case 110:	//光串
 		case 111:	//暗串
 		{
-			effect.inflicts.push(2.5e7);
+			effect.inflicts.push(2500_0000);
 			break;
 		}
 		case 89: { //5色强化
-			effect.inflicts.push(2e7);
+			effect.inflicts.push(2000_0000);
 			effect.addCombo.push(2);
 			break;
 		}
@@ -1867,32 +1867,35 @@ function tIf_Effect(leader1id, leader2id, leader1id_original,leader2id_original,
 			effect.addCombo.push(3);
 			break;
 		}
-		case 95: //3色强化
-		case 100: //U强化
+		case 95:	//3色强化
+		case 100:	//U强化
 		case 113:	//火竖
 		case 114:	//水竖
 		case 115:	//木竖
 		case 116:	//光竖
 		case 117:	//暗竖
-		case 118:	//火水
-		case 119:	//水木
-		case 120:	//木火
+		case 118:	//火-水
+		case 119:	//水-木
+		case 120:	//木-火
 		{ 
 			effect.addCombo.push(2);
 			break;
 		}
-		case 87:  //十字强化
-		case 88:  //T强化
-		case 101: //4色强化
+		case 87:	//十字强化
+		case 88:	//T强化
+		case 101:	//4色强化
 		{
-			effect.inflicts.push(1e7);
+			effect.inflicts.push(1000_0000);
 			effect.addCombo.push(2);
 			break;
 		}
-		case 102: //水横强化
-		case 106: //火横强化
+		case 102:	//水横强化
+		case 106:	//火横强化
+		case 127:	//木横强化
+		case 128:	//光横强化
+		case 129:	//暗横强化
 		{
-			effect.inflicts.push(1e7);
+			effect.inflicts.push(2000_0000);
 			effect.addCombo.push(1);
 			break;
 		}
@@ -2024,7 +2027,8 @@ function countMoveTime(team, leader1id, leader2id, teamIdx) {
 				case PAD_PASS_BADGE: //月卡
 					moveTime.duration.badge = 4;
 					break;
-				case 22: case 23: //状态异常耐性&SB++ 辅助无效
+				case 22: case 23: //状态异常耐性 & SB++ 辅助无效
+				case 121: case 122: case 123: case 124: //扑克4色 辅助无效
 					moveTime.duration.badge = 3;
 					break;
 			}

@@ -7758,9 +7758,9 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 					reduce.scale = 0.05;
 					break;
 				}
-				case 118:	//火水
-				case 119:	//水木
-				case 120:	//木火
+				case 118:	//火-水
+				case 119:	//水-木
+				case 120:	//木-火
 				{
 					reduce.scale = 0.06;
 					break;
@@ -7816,6 +7816,11 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 				case 100:	//U强化
 				case 101:	//四色强化
 					return 1.05;
+
+				case 121: return member.card.attrs.includes(Attributes.Water) ? 1.80 : 1; //水黑桃
+				case 122: return member.card.attrs.includes(Attributes.Fire) ? 1.80 : 1; //火红桃
+				case 123: return member.card.attrs.includes(Attributes.Light) ? 1.80 : 1; //光方块
+				case 124: return member.card.attrs.includes(Attributes.Wood) ? 1.80 : 1; //木梅花
 
 				case 24: case 79: return member.card.collabId === 92 ? 1.15 : 1; //英雄学院徽章
 				case 25: return member.card.gachaIds.includes(1) ? 1.15 : 1; //画师桶，1号徽章
