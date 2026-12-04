@@ -22,7 +22,7 @@ let selectedDeviceId; //视频源id
 
 let draggedNode = null; // 保存被拖动的原始节点
 
-const dataStructure = 5; //阵型输出数据的结构版本
+const dataStructure = 6; //阵型输出数据的结构版本
 const cfgPrefix = "PADDF-"; //设置名称的前缀
 const className_displayNone = "display-none";
 const dataAttrName = "data-value"; //用于储存默认数据的属性名
@@ -994,40 +994,51 @@ Formation.prototype.loadObj = function(f) {
 				const fm = tf[1][mi];
 				m.loadObj(fm, dataVeision);
 			});
-			t[2] = dataVeision > 3 ? //徽章
-					(dataVeision < 5 && tf[2] == 50 ? PAD_PASS_BADGE : tf[2]) //5版开始月卡徽章用开关1<<7来识别
-					: badgeConvert(tf[2]); //1、2版老数据的徽章
+			t[2] = (()=>{
+				if (dataVeision <= 3) {
+					return badgeConvert(tf[2]);
+				}
+				else if (dataVeision < 5 && tf[2] === 50 ) {
+					return PAD_PASS_BADGE
+				}
+				else if (dataVeision < 6 && tf[2] === (1 << 7 | 1) ) {
+					return PAD_PASS_BADGE
+				}
+				else {
+					return tf[2];
+				}
+				function badgeConvert(old)
+				{
+					switch (old)
+					{
+						case 0:case 1:case 2:case 3:case 4:case 5:case 6:case 7:case 8: {
+							return old + 1;
+						}
+						case 9: {
+							return 11;
+						}
+						case 10:case 11:case 12: {
+							return old + 7;
+						}
+						case 13: {
+							return 21;
+						}
+						case 14: {
+							return 10;
+						}
+						case 15:case 16:case 17: {
+							return old - 3;
+						}
+						case 18: { //月卡
+							return PAD_PASS_BADGE ;
+						}
+						default: return 1;
+					}
+				}
+			})(); 
 			t[3] = tf[3] ?? 0; //队长
 		}
 	});
-	function badgeConvert(old)
-	{
-		switch (old)
-		{
-			case 0:case 1:case 2:case 3:case 4:case 5:case 6:case 7:case 8: {
-				return old + 1;
-			}
-			case 9: {
-				return 11;
-			}
-			case 10:case 11:case 12: {
-				return old + 7;
-			}
-			case 13: {
-				return 21;
-			}
-			case 14: {
-				return 10;
-			}
-			case 15:case 16:case 17: {
-				return old - 3;
-			}
-			case 18: { //月卡
-				return 1<<7 | 1 ;
-			}
-			default: return 1;
-		}
-	}
 	if (f.r)
 	{
 		if (Array.isArray(f.r[0])) {
@@ -1563,7 +1574,7 @@ class PlayerDataDeck {
 		let decks = datas.map(deck=>new PlayerDataDeck(deck, parsedCards));
 		if (Boolean(decks2)) //如果开了月卡
 		{
-			decks.forEach(deck=>{if (deck.badge === 1) deck.badge |= 1 << 7;}); //觉醒1打开月卡flag
+			decks.forEach(deck=>{if (deck.badge === 1) deck.badge = PAD_PASS_BADGE;}); //觉醒1打开月卡flag
 		}
 		return decks;
 	}

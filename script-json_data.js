@@ -633,7 +633,7 @@ equivalent_effect_awoken.push({id: 137, effect: [ //5色+
 // 	{ id:equivalent_effect_awoken.specialAwokens.ability_10p, num:1.25 }
 // ]});
 
-const PAD_PASS_BADGE = 1<<7 | 1; //本程序的月卡徽章编号，129
+const PAD_PASS_BADGE = 1<<15 | 1; //本程序的月卡徽章编号，32769
 //官方的徽章排列顺序
 const official_badge_sorting = [ //20是没有启用的全属性徽章，现在也不在游戏内显示了
 	  1, PAD_PASS_BADGE, 22, 23,  2,  3,  4,  5,  6,
@@ -648,7 +648,7 @@ const official_badge_sorting = [ //20是没有启用的全属性徽章，现在�
 	 91, 92, 93, 94, 95, 96, 97, 98, 99,
 	100,101,102,104,105,106,107,108,109,
 	110,111,112,113,114,115,116,117,
-	118,119,120,121,122,123,124,125,126,
+	118,119,120,121,122,123,124,125,126,127,128,129,
 ]
 //官方的觉醒排列顺序
 const official_awoken_sorting = [

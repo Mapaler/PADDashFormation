@@ -1757,7 +1757,7 @@ const cachesMap = new Map([
 	],
 	[
 		"script-json_data.js",
-		"04ba3e87d2396300"
+		"cc87caddc49b395a"
 	],
 	[
 		"script-skill-parser.js",
@@ -1765,11 +1765,11 @@ const cachesMap = new Map([
 	],
 	[
 		"script-universal_function.js",
-		"ad257774562bccc5"
+		"fe234863b2a6f0d7"
 	],
 	[
 		"script.js",
-		"e7b1ed5669d74e89"
+		"ef91ac0c47743631"
 	],
 	[
 		"solo.html",
@@ -1781,7 +1781,7 @@ const cachesMap = new Map([
 	],
 	[
 		"style-monsterimages.css",
-		"726d146cfd7ee23a"
+		"c823a806256f0e6a"
 	],
 	[
 		"style.css",
@@ -1861,7 +1861,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/badge.png",
-		"863d1e9436ad33d5"
+		"dcada4fd870a1d0b"
 	],
 	[
 		"images/brown-button.svg",

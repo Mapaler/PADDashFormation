@@ -1588,6 +1588,10 @@ body:not([data-game-source="ja"]) .latent-icon:where(
 .badge:where( /*去武器的白色徽章底*/
 	[data-badge-icon='22'],
 	[data-badge-icon='23'],
+	[data-badge-icon='121'], /* 扑克4色 */
+	[data-badge-icon='122'],
+	[data-badge-icon='123'],
+	[data-badge-icon='124'],
 ){
 	background-position-x: calc(var(--badge-width) * -1);
 }
@@ -1635,7 +1639,7 @@ body:not([data-game-source="ja"]) .latent-icon:where(
 ){
 	background-position-y: calc(var(--badge-height) * -1);
 }
-.badge[data-badge-icon='129']::before{ /*月卡*/
+.badge[data-badge-icon='32769']::before{ /*月卡*/
 	--icon-x-index: 1;
 	--icon-y-index: 0;
 }
@@ -2020,6 +2024,393 @@ body:not([data-game-source="ja"]) .latent-icon:where(
 .badge[data-badge-icon='126']::before{
 	--icon-y-index: 126;
 }
+.badge[data-badge-icon='127']::before{
+	--icon-y-index: 127;
+}
+.badge[data-badge-icon='128']::before{
+	--icon-y-index: 128;
+}
+.badge[data-badge-icon='129']::before{
+	--icon-y-index: 129;
+}
+.badge[data-badge-icon='130']::before{
+	--icon-y-index: 130;
+}
+.badge[data-badge-icon='131']::before{
+	--icon-y-index: 131;
+}
+.badge[data-badge-icon='132']::before{
+	--icon-y-index: 132;
+}
+.badge[data-badge-icon='133']::before{
+	--icon-y-index: 133;
+}
+.badge[data-badge-icon='134']::before{
+	--icon-y-index: 134;
+}
+.badge[data-badge-icon='135']::before{
+	--icon-y-index: 135;
+}
+.badge[data-badge-icon='136']::before{
+	--icon-y-index: 136;
+}
+.badge[data-badge-icon='137']::before{
+	--icon-y-index: 137;
+}
+.badge[data-badge-icon='138']::before{
+	--icon-y-index: 138;
+}
+.badge[data-badge-icon='139']::before{
+	--icon-y-index: 139;
+}
+.badge[data-badge-icon='140']::before{
+	--icon-y-index: 140;
+}
+.badge[data-badge-icon='141']::before{
+	--icon-y-index: 141;
+}
+.badge[data-badge-icon='142']::before{
+	--icon-y-index: 142;
+}
+.badge[data-badge-icon='143']::before{
+	--icon-y-index: 143;
+}
+.badge[data-badge-icon='144']::before{
+	--icon-y-index: 144;
+}
+.badge[data-badge-icon='145']::before{
+	--icon-y-index: 145;
+}
+.badge[data-badge-icon='146']::before{
+	--icon-y-index: 146;
+}
+.badge[data-badge-icon='147']::before{
+	--icon-y-index: 147;
+}
+.badge[data-badge-icon='148']::before{
+	--icon-y-index: 148;
+}
+.badge[data-badge-icon='149']::before{
+	--icon-y-index: 149;
+}
+.badge[data-badge-icon='150']::before{
+	--icon-y-index: 150;
+}
+.badge[data-badge-icon='151']::before{
+	--icon-y-index: 151;
+}
+.badge[data-badge-icon='152']::before{
+	--icon-y-index: 152;
+}
+.badge[data-badge-icon='153']::before{
+	--icon-y-index: 153;
+}
+.badge[data-badge-icon='154']::before{
+	--icon-y-index: 154;
+}
+.badge[data-badge-icon='155']::before{
+	--icon-y-index: 155;
+}
+.badge[data-badge-icon='156']::before{
+	--icon-y-index: 156;
+}
+.badge[data-badge-icon='157']::before{
+	--icon-y-index: 157;
+}
+.badge[data-badge-icon='158']::before{
+	--icon-y-index: 158;
+}
+.badge[data-badge-icon='159']::before{
+	--icon-y-index: 159;
+}
+.badge[data-badge-icon='160']::before{
+	--icon-y-index: 160;
+}
+.badge[data-badge-icon='161']::before{
+	--icon-y-index: 161;
+}
+.badge[data-badge-icon='162']::before{
+	--icon-y-index: 162;
+}
+.badge[data-badge-icon='163']::before{
+	--icon-y-index: 163;
+}
+.badge[data-badge-icon='164']::before{
+	--icon-y-index: 164;
+}
+.badge[data-badge-icon='165']::before{
+	--icon-y-index: 165;
+}
+.badge[data-badge-icon='166']::before{
+	--icon-y-index: 166;
+}
+.badge[data-badge-icon='167']::before{
+	--icon-y-index: 167;
+}
+.badge[data-badge-icon='168']::before{
+	--icon-y-index: 168;
+}
+.badge[data-badge-icon='169']::before{
+	--icon-y-index: 169;
+}
+.badge[data-badge-icon='170']::before{
+	--icon-y-index: 170;
+}
+.badge[data-badge-icon='171']::before{
+	--icon-y-index: 171;
+}
+.badge[data-badge-icon='172']::before{
+	--icon-y-index: 172;
+}
+.badge[data-badge-icon='173']::before{
+	--icon-y-index: 173;
+}
+.badge[data-badge-icon='174']::before{
+	--icon-y-index: 174;
+}
+.badge[data-badge-icon='175']::before{
+	--icon-y-index: 175;
+}
+.badge[data-badge-icon='176']::before{
+	--icon-y-index: 176;
+}
+.badge[data-badge-icon='177']::before{
+	--icon-y-index: 177;
+}
+.badge[data-badge-icon='178']::before{
+	--icon-y-index: 178;
+}
+.badge[data-badge-icon='179']::before{
+	--icon-y-index: 179;
+}
+.badge[data-badge-icon='180']::before{
+	--icon-y-index: 180;
+}
+.badge[data-badge-icon='181']::before{
+	--icon-y-index: 181;
+}
+.badge[data-badge-icon='182']::before{
+	--icon-y-index: 182;
+}
+.badge[data-badge-icon='183']::before{
+	--icon-y-index: 183;
+}
+.badge[data-badge-icon='184']::before{
+	--icon-y-index: 184;
+}
+.badge[data-badge-icon='185']::before{
+	--icon-y-index: 185;
+}
+.badge[data-badge-icon='186']::before{
+	--icon-y-index: 186;
+}
+.badge[data-badge-icon='187']::before{
+	--icon-y-index: 187;
+}
+.badge[data-badge-icon='188']::before{
+	--icon-y-index: 188;
+}
+.badge[data-badge-icon='189']::before{
+	--icon-y-index: 189;
+}
+.badge[data-badge-icon='190']::before{
+	--icon-y-index: 190;
+}
+.badge[data-badge-icon='191']::before{
+	--icon-y-index: 191;
+}
+.badge[data-badge-icon='192']::before{
+	--icon-y-index: 192;
+}
+.badge[data-badge-icon='193']::before{
+	--icon-y-index: 193;
+}
+.badge[data-badge-icon='194']::before{
+	--icon-y-index: 194;
+}
+.badge[data-badge-icon='195']::before{
+	--icon-y-index: 195;
+}
+.badge[data-badge-icon='196']::before{
+	--icon-y-index: 196;
+}
+.badge[data-badge-icon='197']::before{
+	--icon-y-index: 197;
+}
+.badge[data-badge-icon='198']::before{
+	--icon-y-index: 198;
+}
+.badge[data-badge-icon='199']::before{
+	--icon-y-index: 199;
+}
+.badge[data-badge-icon='200']::before{
+	--icon-y-index: 200;
+}
+.badge[data-badge-icon='201']::before{
+	--icon-y-index: 201;
+}
+.badge[data-badge-icon='202']::before{
+	--icon-y-index: 202;
+}
+.badge[data-badge-icon='203']::before{
+	--icon-y-index: 203;
+}
+.badge[data-badge-icon='204']::before{
+	--icon-y-index: 204;
+}
+.badge[data-badge-icon='205']::before{
+	--icon-y-index: 205;
+}
+.badge[data-badge-icon='206']::before{
+	--icon-y-index: 206;
+}
+.badge[data-badge-icon='207']::before{
+	--icon-y-index: 207;
+}
+.badge[data-badge-icon='208']::before{
+	--icon-y-index: 208;
+}
+.badge[data-badge-icon='209']::before{
+	--icon-y-index: 209;
+}
+.badge[data-badge-icon='210']::before{
+	--icon-y-index: 210;
+}
+.badge[data-badge-icon='211']::before{
+	--icon-y-index: 211;
+}
+.badge[data-badge-icon='212']::before{
+	--icon-y-index: 212;
+}
+.badge[data-badge-icon='213']::before{
+	--icon-y-index: 213;
+}
+.badge[data-badge-icon='214']::before{
+	--icon-y-index: 214;
+}
+.badge[data-badge-icon='215']::before{
+	--icon-y-index: 215;
+}
+.badge[data-badge-icon='216']::before{
+	--icon-y-index: 216;
+}
+.badge[data-badge-icon='217']::before{
+	--icon-y-index: 217;
+}
+.badge[data-badge-icon='218']::before{
+	--icon-y-index: 218;
+}
+.badge[data-badge-icon='219']::before{
+	--icon-y-index: 219;
+}
+.badge[data-badge-icon='220']::before{
+	--icon-y-index: 220;
+}
+.badge[data-badge-icon='221']::before{
+	--icon-y-index: 221;
+}
+.badge[data-badge-icon='222']::before{
+	--icon-y-index: 222;
+}
+.badge[data-badge-icon='223']::before{
+	--icon-y-index: 223;
+}
+.badge[data-badge-icon='224']::before{
+	--icon-y-index: 224;
+}
+.badge[data-badge-icon='225']::before{
+	--icon-y-index: 225;
+}
+.badge[data-badge-icon='226']::before{
+	--icon-y-index: 226;
+}
+.badge[data-badge-icon='227']::before{
+	--icon-y-index: 227;
+}
+.badge[data-badge-icon='228']::before{
+	--icon-y-index: 228;
+}
+.badge[data-badge-icon='229']::before{
+	--icon-y-index: 229;
+}
+.badge[data-badge-icon='230']::before{
+	--icon-y-index: 230;
+}
+.badge[data-badge-icon='231']::before{
+	--icon-y-index: 231;
+}
+.badge[data-badge-icon='232']::before{
+	--icon-y-index: 232;
+}
+.badge[data-badge-icon='233']::before{
+	--icon-y-index: 233;
+}
+.badge[data-badge-icon='234']::before{
+	--icon-y-index: 234;
+}
+.badge[data-badge-icon='235']::before{
+	--icon-y-index: 235;
+}
+.badge[data-badge-icon='236']::before{
+	--icon-y-index: 236;
+}
+.badge[data-badge-icon='237']::before{
+	--icon-y-index: 237;
+}
+.badge[data-badge-icon='238']::before{
+	--icon-y-index: 238;
+}
+.badge[data-badge-icon='239']::before{
+	--icon-y-index: 239;
+}
+.badge[data-badge-icon='240']::before{
+	--icon-y-index: 240;
+}
+.badge[data-badge-icon='241']::before{
+	--icon-y-index: 241;
+}
+.badge[data-badge-icon='242']::before{
+	--icon-y-index: 242;
+}
+.badge[data-badge-icon='243']::before{
+	--icon-y-index: 243;
+}
+.badge[data-badge-icon='244']::before{
+	--icon-y-index: 244;
+}
+.badge[data-badge-icon='245']::before{
+	--icon-y-index: 245;
+}
+.badge[data-badge-icon='246']::before{
+	--icon-y-index: 246;
+}
+.badge[data-badge-icon='247']::before{
+	--icon-y-index: 247;
+}
+.badge[data-badge-icon='248']::before{
+	--icon-y-index: 248;
+}
+.badge[data-badge-icon='249']::before{
+	--icon-y-index: 249;
+}
+.badge[data-badge-icon='250']::before{
+	--icon-y-index: 250;
+}
+.badge[data-badge-icon='251']::before{
+	--icon-y-index: 251;
+}
+.badge[data-badge-icon='252']::before{
+	--icon-y-index: 252;
+}
+.badge[data-badge-icon='253']::before{
+	--icon-y-index: 253;
+}
+.badge[data-badge-icon='254']::before{
+	--icon-y-index: 254;
+}
+.badge[data-badge-icon='255']::before{
+	--icon-y-index: 255;
+}
 /*中文徽章*/
 :lang(zh) .badge:where(
 	[data-badge-icon='1'],
@@ -2027,7 +2418,7 @@ body:not([data-game-source="ja"]) .latent-icon:where(
 	[data-badge-icon='20'],
 	[data-badge-icon='93'],
 	[data-badge-icon='94'],
-	[data-badge-icon='129'],
+	[data-badge-icon='32769'],
 )::before {
 	--icon-x-index: 3;
 }
