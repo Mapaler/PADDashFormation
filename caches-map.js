@@ -549,7 +549,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_138.PNG",
-		"f1ddccdb15877b9e"
+		"af9e8f626407aae5"
 	],
 	[
 		"images/cards_ja/CARDS_139.PNG",
@@ -557,7 +557,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_140.PNG",
-		"1187be1022f5b490"
+		"997ea80e919e19b4"
 	],
 	[
 		"images/cards_ja/CARDS_141.PNG",
@@ -569,11 +569,11 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_143.PNG",
-		"d217cc972e63ff49"
+		"00463a455f2106f9"
 	],
 	[
 		"images/cards_ja/CARDS_144.PNG",
-		"74cdf55765569d5b"
+		"6d499ea55aea14a3"
 	],
 	[
 		"images/cards_ja/CARDS_145.PNG",
@@ -861,7 +861,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_071.PNG",
-		"1e50b8d7cc64b859"
+		"d03d99f624692b97"
 	],
 	[
 		"images/cards_en/CARDS_072.PNG",
@@ -961,7 +961,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_096.PNG",
-		"b178ce30160bda23"
+		"fba33d3c85a22ca3"
 	],
 	[
 		"images/cards_en/CARDS_097.PNG",
@@ -1121,7 +1121,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_136.PNG",
-		"b1d9279fdea94047"
+		"393e257dc58f7ec4"
 	],
 	[
 		"images/cards_en/CARDS_137.PNG",
@@ -1137,7 +1137,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_140.PNG",
-		"e2428e6568b2e62d"
+		"7f5afc3b5db0dc67"
 	],
 	[
 		"images/cards_en/CARDS_141.PNG",
@@ -1145,11 +1145,11 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_142.PNG",
-		"e67bd9e4dcaaaa75"
+		"e4afea28fd410de5"
 	],
 	[
 		"images/cards_en/CARDS_143.PNG",
-		"5244e2d32c996587"
+		"9a4cbf1ea8bc7d68"
 	],
 	[
 		"images/cards_ko/CARDS_001.PNG",
@@ -1433,7 +1433,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_071.PNG",
-		"1e50b8d7cc64b859"
+		"d03d99f624692b97"
 	],
 	[
 		"images/cards_ko/CARDS_072.PNG",
@@ -1533,7 +1533,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_096.PNG",
-		"b178ce30160bda23"
+		"fba33d3c85a22ca3"
 	],
 	[
 		"images/cards_ko/CARDS_097.PNG",
@@ -1693,7 +1693,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_136.PNG",
-		"b1d9279fdea94047"
+		"393e257dc58f7ec4"
 	],
 	[
 		"images/cards_ko/CARDS_137.PNG",
@@ -1709,7 +1709,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_140.PNG",
-		"e2428e6568b2e62d"
+		"7f5afc3b5db0dc67"
 	],
 	[
 		"images/cards_ko/CARDS_141.PNG",
@@ -1717,11 +1717,11 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_142.PNG",
-		"e67bd9e4dcaaaa75"
+		"e4afea28fd410de5"
 	],
 	[
 		"images/cards_ko/CARDS_143.PNG",
-		"5244e2d32c996587"
+		"9a4cbf1ea8bc7d68"
 	],
 	[
 		"fonts/fa-regular-400.woff2",
