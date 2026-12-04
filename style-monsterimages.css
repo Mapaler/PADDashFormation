@@ -1464,12 +1464,12 @@
 	--icon-x-index: 1;
 }
 /* 日服 v23.5 更新将 ×4、×8 上限改成了 ×5、×10 */
-body:not([data-game-source="ja"]) .latent-icon:where(
+/*body:not([data-game-source="ja"]) .latent-icon:where(
 	[data-latent-icon='42'],
 	[data-latent-icon='49'],
 )::before{
 	--icon-x-index: 2;
-}
+}*/
 
 /* 编辑界面特殊的 三维潜觉 */
 .latent-ul-div .latent-ul .latent-icon[data-latent-icon='12']::before

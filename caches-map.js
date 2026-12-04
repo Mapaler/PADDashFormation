@@ -1781,7 +1781,7 @@ const cachesMap = new Map([
 	],
 	[
 		"style-monsterimages.css",
-		"c823a806256f0e6a"
+		"de2749df3505e8a5"
 	],
 	[
 		"style.css",
