@@ -577,7 +577,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_145.PNG",
-		"b6c62d2a664154df"
+		"f5febba03a268c3c"
 	],
 	[
 		"images/cards_en/CARDS_001.PNG",
@@ -1765,7 +1765,7 @@ const cachesMap = new Map([
 	],
 	[
 		"multi.html",
-		"006a2fdd1015e55e"
+		"f32757b663f23ac4"
 	],
 	[
 		"script-custom_elements.js",
@@ -1773,7 +1773,7 @@ const cachesMap = new Map([
 	],
 	[
 		"script-json_data.js",
-		"cc87caddc49b395a"
+		"339c67ca28c4f5ee"
 	],
 	[
 		"script-skill-parser.js",
@@ -1785,11 +1785,11 @@ const cachesMap = new Map([
 	],
 	[
 		"script.js",
-		"2ae5bfa3f5c20ef8"
+		"241aa29c239853a7"
 	],
 	[
 		"solo.html",
-		"bb2aad08c22558f1"
+		"638428d586b210c3"
 	],
 	[
 		"style-fix-html2canvas.css",
@@ -1797,7 +1797,7 @@ const cachesMap = new Map([
 	],
 	[
 		"style-monsterimages.css",
-		"de2749df3505e8a5"
+		"cd3f106f8810999b"
 	],
 	[
 		"style.css",
@@ -1809,7 +1809,7 @@ const cachesMap = new Map([
 	],
 	[
 		"triple.html",
-		"734058fd5f812ba6"
+		"84618e634f697239"
 	],
 	[
 		"languages/en.css",
@@ -1869,7 +1869,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/awoken.png",
-		"6d4da99dd095e839"
+		"bbff75aa0fb0e9bb"
 	],
 	[
 		"images/badge-bg.png",

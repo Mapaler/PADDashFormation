@@ -1190,6 +1190,27 @@
 .awoken-icon[data-awoken-icon='153']{/*暗竖*/
 	--icon-y-index: 153;
 }
+.awoken-icon[data-awoken-icon='154']{/*手里剑*/
+	--icon-y-index: 154;
+}
+.awoken-icon[data-awoken-icon='155']{/*护额*/
+	--icon-y-index: 155;
+}
+.awoken-icon[data-awoken-icon='156']{/*防禁火*/
+	--icon-y-index: 156;
+}
+.awoken-icon[data-awoken-icon='157']{/*防禁水*/
+	--icon-y-index: 157;
+}
+.awoken-icon[data-awoken-icon='158']{/*防禁木*/
+	--icon-y-index: 158;
+}
+.awoken-icon[data-awoken-icon='159']{/*防禁光*/
+	--icon-y-index: 159;
+}
+.awoken-icon[data-awoken-icon='160']{/*防禁暗*/
+	--icon-y-index: 160;
+}
 :lang(zh) .awoken-icon:where(
 	[data-awoken-icon='46'],
 	[data-awoken-icon='47'],
@@ -1204,6 +1225,26 @@
 	[data-awoken-icon='109'],
 ){
 	--icon-x-index: 1;
+}
+/* v23.7 目前的两个空位 */
+.official-awoken-sorting .awoken-ul .awoken-icon:where(
+	[data-awoken-icon='98'],
+	[data-awoken-icon='115'],
+){
+	visibility: hidden;
+}
+.official-awoken-sorting .awoken-ul > li:where(:has(
+  .awoken-icon:is(
+    [data-awoken-icon='10'], [data-awoken-icon='11'], [data-awoken-icon='14'],
+    [data-awoken-icon='15'], [data-awoken-icon='16'], [data-awoken-icon='17'],
+    [data-awoken-icon='18'], [data-awoken-icon='19'], [data-awoken-icon='12'],
+    [data-awoken-icon='13'], [data-awoken-icon='116'], [data-awoken-icon='117'],
+    [data-awoken-icon='118'], [data-awoken-icon='119'], [data-awoken-icon='120'],
+    [data-awoken-icon='121'], [data-awoken-icon='122'], [data-awoken-icon='123'],
+    [data-awoken-icon='124'], [data-awoken-icon='125']
+  )
+)) {
+  display: none;
 }
 /*类型*/
 .type-icon

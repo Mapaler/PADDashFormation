@@ -1670,6 +1670,13 @@ const teamsCount = 3;
 						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="151"></button><!--木竖--></li>
 						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="152"></button><!--光竖--></li>
 						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="153"></button><!--暗竖--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="154"></button><!--手里剑--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="155"></button><!--护额--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="156" data-max-count="1"></button><!--防禁火--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="157" data-max-count="1"></button><!--防禁水--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="158" data-max-count="1"></button><!--防禁木--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="159" data-max-count="1"></button><!--防禁光--></li>
+						<li class="awoken-count"><button class="awoken-icon" data-awoken-icon="160" data-max-count="1"></button><!--防禁暗--></li>
 					</ul>
 				</div>
 				<details class="sawoken-detail"><!--超觉醒列表-->
@@ -1828,6 +1835,13 @@ const teamsCount = 3;
 						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="151" id="search-awoken-151" /><label class="awoken-icon" data-awoken-icon="151" for="search-awoken-151"></label><!--木竖--></li>
 						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="152" id="search-awoken-152" /><label class="awoken-icon" data-awoken-icon="152" for="search-awoken-152"></label><!--光竖--></li>
 						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="153" id="search-awoken-153" /><label class="awoken-icon" data-awoken-icon="153" for="search-awoken-153"></label><!--暗竖--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="154" id="search-awoken-154" /><label class="awoken-icon" data-awoken-icon="154" for="search-awoken-154"></label><!--手里剑--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="155" id="search-awoken-155" /><label class="awoken-icon" data-awoken-icon="155" for="search-awoken-155"></label><!--护额--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="156" id="search-awoken-156" /><label class="awoken-icon" data-awoken-icon="156" for="search-awoken-156"></label><!--防禁火--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="157" id="search-awoken-157" /><label class="awoken-icon" data-awoken-icon="157" for="search-awoken-157"></label><!--防禁水--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="158" id="search-awoken-158" /><label class="awoken-icon" data-awoken-icon="158" for="search-awoken-158"></label><!--防禁木--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="159" id="search-awoken-159" /><label class="awoken-icon" data-awoken-icon="159" for="search-awoken-159"></label><!--防禁光--></li>
+						<li class="awoken-count"><input type="checkbox" class="sawoken-check" name="types" value="160" id="search-awoken-160" /><label class="awoken-icon" data-awoken-icon="160" for="search-awoken-160"></label><!--防禁暗--></li>
 					</ul>
 				</details>
 			</div>
@@ -2123,16 +2137,31 @@ const teamsCount = 3;
 						<li class="team-member-icon"></li>
 					</ul>
 				</li>
+				<!--防除武-->
+				<li><icon class="awoken-icon" data-awoken-icon="148"></icon>
+					<ul class="team-flags">
+						<li class="team-member-icon"></li>
+						<li class="team-member-icon"></li>
+						<li class="team-member-icon"></li>
+						<li class="team-member-icon"></li>
+						<li class="team-member-icon"></li>
+						<li class="team-member-icon"></li>
+					</ul>
+				</li>
 				<!--SX-->
 				<li><icon class="awoken-icon" data-awoken-icon="28"></icon><meter min="0" max="100" optimum="100" low="60" high="90"></meter><span class="prob"></span></li>
-				<!--暗-->
-				<li><icon class="awoken-icon" data-awoken-icon="68"></icon><meter min="0" max="100" optimum="100" low="60" high="90"></meter><span class="prob"></span></li>
-				<!--废-->
-				<li><icon class="awoken-icon" data-awoken-icon="69"></icon><meter min="0" max="100" optimum="100" low="60" high="90"></meter><span class="prob"></span></li>
-				<!--毒-->
-				<li><icon class="awoken-icon" data-awoken-icon="70"></icon><meter min="0" max="100" optimum="100" low="60" high="90"></meter><span class="prob"></span></li>
 				<!--下午茶-->
 				<li><icon class="awoken-icon" data-awoken-icon="132"></icon><meter min="0" max="100" optimum="100" low="60" high="90"></meter><span class="prob"></span></li>
+
+				<!--单项开关-->
+				<li>
+					<!--暗-->
+					<icon class="awoken-icon" data-awoken-icon="68" style="margin-right: auto;"></icon>
+					<!--废-->
+					<icon class="awoken-icon" data-awoken-icon="69" style="margin-right: auto;"></icon>
+					<!--毒-->
+					<icon class="awoken-icon" data-awoken-icon="70" style="margin-right: auto;"></icon>
+				</li>
 
 				<!--掉+珠-->
 				<li style="grid-column: span 2;">
@@ -2167,6 +2196,7 @@ const teamsCount = 3;
 					<!--掉毒-->
 					<icon class="latent-icon" data-latent-icon="15" data-latent-hole="1" style="margin-right: auto;"></icon>
 				</li>
+
 				<!--普通C珠-->
 				<li style="grid-column: 1 / 3;"><icon class="awoken-icon" data-awoken-icon="62"></icon>
 					<ul class="orb-list"><li class="orb" data-orb-icon="0"></li><li class="orb" data-orb-icon="1"></li><li class="orb" data-orb-icon="2"></li><li class="orb" data-orb-icon="3"></li><li class="orb" data-orb-icon="4"></li></ul>
@@ -2194,11 +2224,7 @@ const teamsCount = 3;
 				<!--十字追部位-->
 				<li style="grid-column: 3 / 5;"><icon class="latent-icon show-enabling-awokwn" data-latent-icon="50"></icon>
 					<ul class="orb-list"><li class="orb" data-orb-icon="0"></li><li class="orb" data-orb-icon="1"></li><li class="orb" data-orb-icon="2"></li><li class="orb" data-orb-icon="3"></li><li class="orb" data-orb-icon="4"></li></ul>
-				</li>
-				<!--竖心追解云封-->
-				<li style="grid-column: 3 / 4;"><icon class="latent-icon show-enabling-awokwn" data-latent-icon="46"></icon><span class="count" data-prefix="×"></span></li>
-				<!--心横解转转-->
-				<li style="grid-column: 4 / 5;"><icon class="latent-icon show-enabling-awokwn" data-latent-icon="40"></icon><span class="count" data-prefix="×"></span></li>
+				</li>				
 				<!--C珠破吸
 				<li style="grid-column: span 2;"><icon class="latent-icon show-enabling-awokwn" data-latent-icon="39"></icon>
 					<ul class="orb-list"><li class="orb" data-orb-icon="0"></li><li class="orb" data-orb-icon="1"></li><li class="orb" data-orb-icon="2"></li><li class="orb" data-orb-icon="3"></li><li class="orb" data-orb-icon="4"></li></ul>
@@ -2219,17 +2245,31 @@ const teamsCount = 3;
 					<icon class="awoken-icon" data-awoken-icon="50"></icon><span class="count"></span>
 					<icon class="meter" data-icon-type="breaking-shield"></icon><span class="count" data-postfix="%"></span>
 				</li>
-				<!--防除武-->
-				<li><icon class="awoken-icon" data-awoken-icon="148"></icon>
-					<ul class="team-flags">
-						<li class="team-member-icon"></li>
-						<li class="team-member-icon"></li>
-						<li class="team-member-icon"></li>
-						<li class="team-member-icon"></li>
-						<li class="team-member-icon"></li>
-						<li class="team-member-icon"></li>
-					</ul>
+				<!--竖心追解云封-->
+				<li style="grid-column: 3 / 4;"><icon class="latent-icon show-enabling-awokwn" data-latent-icon="46"></icon><span class="count" data-prefix="×"></span></li>
+				<!--心横解转转-->
+				<li style="grid-column: 4 / 5;"><icon class="latent-icon show-enabling-awokwn" data-latent-icon="40"></icon><span class="count" data-prefix="×"></span></li>
+
+				<!--手里剑十字-->
+				<li style="grid-column: 1 / 3;"><icon class="awoken-icon" data-awoken-icon="154"></icon>
+					<ul class="orb-list"><li class="orb" data-orb-icon="0"></li><li class="orb" data-orb-icon="1"></li><li class="orb" data-orb-icon="2"></li><li class="orb" data-orb-icon="3"></li><li class="orb" data-orb-icon="4"></li></ul>
 				</li>
+				<!--防禁消-->
+				<li style="grid-column: span 2;">
+					<icon class="awoken-icon" data-awoken-icon="156"></icon>
+					<icon class="awoken-icon" data-awoken-icon="157"></icon>
+					<icon class="awoken-icon" data-awoken-icon="158"></icon>
+					<icon class="awoken-icon" data-awoken-icon="159"></icon>
+					<icon class="awoken-icon" data-awoken-icon="160"></icon>
+				</li>
+				<!--5色竖列
+				<li style="grid-column: span 2;">
+					<icon class="awoken-icon count" data-awoken-icon="149"></icon>
+					<icon class="awoken-icon count" data-awoken-icon="150"></icon>
+					<icon class="awoken-icon count" data-awoken-icon="151"></icon>
+					<icon class="awoken-icon count" data-awoken-icon="152"></icon>
+					<icon class="awoken-icon count" data-awoken-icon="153"></icon>
+				</li>-->
 			</ul>
 		</template>
 

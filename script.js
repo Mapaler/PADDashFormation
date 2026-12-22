@@ -6900,7 +6900,8 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 		const thisAwokenNum = awokenCountInTeam(team, equivalentAwoken.small, solo, teamsCount) +
 							  awokenCountInTeam(team, equivalentAwoken.big, solo, teamsCount) * equivalentAwoken.times;
 		let count = 0;
-		count += 1500 * thisAwokenNum; //普通觉醒每个加1500
+		// v23.7 更新
+		count += (isJP ? 5000 : 1500) * thisAwokenNum; //普通觉醒每个加1500
 
 		//自动回复的队长技能
 		const lsAwoken1 = parseLSkill1.filter(skill=>skill.kind == SkillKinds.AutoHeal),
@@ -6943,6 +6944,60 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 					 + teamLatents.filter(l=>l===28+ak).length * 0.025; //大潜觉 2.5%
 			awoken.setAttribute(dataAttrName,Math.round(Math.min(prob,1)*1000)/10);
 		}
+	}
+	//防禁消
+	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"156\"]")) {
+		const awokens = Array.from(targetIcon.parentElement.querySelectorAll(".awoken-icon"));
+
+		for (let ai=0; ai < awokens.length; ai++) {
+
+			const awoken = awokens[ai];
+			const ak = parseInt(awoken.dataset.awokenIcon, 10);
+			const thisAwokenNum = awokenCountInTeam(team, ak, solo, teamsCount);
+			awoken.classList.toggle("disabled", !thisAwokenNum);
+		}
+	}
+	//5色竖列
+	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"149\"]")) {
+		const awokens = Array.from(targetIcon.parentElement.querySelectorAll(".awoken-icon"));
+
+		for (let ai=0; ai < awokens.length; ai++) {
+			const awoken = awokens[ai];
+			const ak = parseInt(awoken.dataset.awokenIcon, 10);
+			const thisAwokenNum = awokenCountInTeam(team, ak, solo, teamsCount);
+
+			let count = thisAwokenNum;
+			awoken.classList.toggle("disabled", !count);
+			if (count == 0)
+				awoken.removeAttribute(dataAttrName);
+			else
+				awoken.setAttribute(dataAttrName,count);
+		}
+
+		// 计算方式不对
+		/*
+		for (let ai=0; ai < awokens.length; ai++) {
+			const awoken = awokens[ai];
+			const ak = parseInt(awoken.dataset.awokenIcon, 10);
+			const attrForAwoken = ak - 149; //得到觉醒编号对应的属性编号
+
+			let count = 0;
+			for (let mi=0; mi < members.length; mi++) {
+				const memberData = members[mi];
+				const assistData = assists[mi];
+				const effectiveAwokens = memberData?.effectiveAwokens(assistData);
+				const thisAwokenNum = effectiveAwokens.filter(_ak=>_ak===ak).length;
+				if (thisAwokenNum == 0) continue;
+				const {attrs=[]} = memberData.getAttrsTypesWithWeapon(assistData) || {};
+				if (attrs.includes(attrForAwoken)) count++;
+			}
+			awoken.classList.toggle("disabled", !count);
+			if (count == 0)
+				awoken.removeAttribute(dataAttrName);
+			else
+				awoken.setAttribute(dataAttrName,count);
+		}
+		*/
 	}
 
 	//掉+珠
@@ -6987,8 +7042,6 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 	}
 	//暗
 	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"68\"]")) {
-		const targetValue = targetIcon.parentElement.querySelector(".prob");
-		const targetMeter = targetIcon.parentElement.querySelector("meter");
 		const equivalentAwoken = equivalent_awoken.find(eak => eak.big === 68);
 		const thisAwokenNum = awokenCountInTeam(team, equivalentAwoken.small, solo, teamsCount) +
 		awokenCountInTeam(team, equivalentAwoken.big, solo, teamsCount) * equivalentAwoken.times;
@@ -7001,14 +7054,10 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 				prob += 1;
 				break;
 		}
-		const percentValue = Math.round(Math.min(prob,1)*100);
-		targetValue.setAttribute(dataAttrName, percentValue);
-		targetMeter.value = percentValue;
+		targetIcon.classList.toggle("disabled", prob === 0);
 	}
 	//废
 	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"69\"]")) {
-		const targetValue = targetIcon.parentElement.querySelector(".prob");
-		const targetMeter = targetIcon.parentElement.querySelector("meter");
 		const equivalentAwoken = equivalent_awoken.find(eak => eak.big === 69);
 		const thisAwokenNum = awokenCountInTeam(team, equivalentAwoken.small, solo, teamsCount) +
 		awokenCountInTeam(team, equivalentAwoken.big, solo, teamsCount) * equivalentAwoken.times;
@@ -7021,14 +7070,10 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 				prob += 1;
 				break;
 		}
-		const percentValue = Math.round(Math.min(prob,1)*100);
-		targetValue.setAttribute(dataAttrName, percentValue);
-		targetMeter.value = percentValue;
+		targetIcon.classList.toggle("disabled", prob === 0);
 	}
 	//毒
 	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"70\"]")) {
-		const targetValue = targetIcon.parentElement.querySelector(".prob");
-		const targetMeter = targetIcon.parentElement.querySelector("meter");
 		const equivalentAwoken = equivalent_awoken.find(eak => eak.big === 70);
 		const thisAwokenNum = awokenCountInTeam(team, equivalentAwoken.small, solo, teamsCount) +
 		awokenCountInTeam(team, equivalentAwoken.big, solo, teamsCount) * equivalentAwoken.times;
@@ -7041,9 +7086,7 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 				prob += 1;
 				break;
 		}
-		const percentValue = Math.round(Math.min(prob,1)*100);
-		targetValue.setAttribute(dataAttrName, percentValue);
-		targetMeter.value = percentValue;
+		targetIcon.classList.toggle("disabled", prob === 0);
 	}
 	//下午茶
 	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"132\"]")) {
@@ -7190,6 +7233,25 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 			orb.setAttribute(dataAttrName,count[oi]);
 		});
 	}
+	//手里剑十字
+	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"154\"]")) {
+		const orbs = Array.from(targetIcon.parentElement.querySelectorAll(".orb-list .orb"));
+		let count = new Array(orbs.length).fill(0);
+		for (let mi=0; mi < members.length; mi++) {
+			const memberData = members[mi];
+			const assistData = assists[mi];
+			let effectiveAwokens = memberData.effectiveAwokens(assistData);
+			let thisAwokenNum = effectiveAwokens.filter(ak=>ak==154).length;
+			if (thisAwokenNum == 0) continue;
+			const {attrs=[]} = memberData.getAttrsTypesWithWeapon(assistData) || {};
+			attrs.distinct().forEach(attr=>{
+				count[attr] += thisAwokenNum;
+			});
+		}
+		orbs.forEach((orb,oi)=>{
+			orb.setAttribute(dataAttrName,count[oi]);
+		});
+	}
 	//十字追部位
 	if (targetIcon = awokenEffectDom.querySelector(".latent-icon[data-latent-icon=\"50\"]")) {
 		const latentId = parseInt(targetIcon.dataset.latentIcon, 10);
@@ -7257,14 +7319,11 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 	//普通C珠
 	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"62\"]")) {
 		const orbs = Array.from(targetIcon.parentElement.querySelectorAll(".orb-list .orb"));
-		//目前没有大觉醒
-		//const equivalentAwoken = equivalent_awoken.find(eak => eak.small === 78);
 		let count = new Array(orbs.length).fill(0);
 		for (let mi=0; mi < members.length; mi++) {
 			const memberData = members[mi];
 			const assistData = assists[mi];
 			let effectiveAwokens = memberData.effectiveAwokens(assistData);
-			//let thisAwokenNum = effectiveAwokens.filter(ak=>ak==equivalentAwoken.small).length + effectiveAwokens.filter(ak=>ak==equivalentAwoken.big).length * equivalentAwoken.times;
 			let thisAwokenNum = effectiveAwokens.filter(ak=>ak==62).length;
 			if (thisAwokenNum == 0) continue;
 			const {attrs=[]} = memberData.getAttrsTypesWithWeapon(assistData) || {};
@@ -7279,15 +7338,12 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 	//C珠破吸
 	if (targetIcon = awokenEffectDom.querySelector(".latent-icon[data-latent-icon=\"39\"]")) {
 		const orbs = Array.from(targetIcon.parentElement.querySelectorAll(".orb-list .orb"));
-		//目前没有大觉醒
-		//const equivalentAwoken = equivalent_awoken.find(eak => eak.small === 27);
 		let count = new Array(orbs.length).fill(0);
 		for (let mi=0; mi < members.length; mi++) {
 			const memberData = members[mi];
 			const assistData = assists[mi];
 			if (memberData.latent.includes(39)) {
 				let effectiveAwokens = memberData.effectiveAwokens(assistData);
-				//let thisAwokenNum = effectiveAwokens.filter(ak=>ak==equivalentAwoken.small).length + effectiveAwokens.filter(ak=>ak==equivalentAwoken.big).length * equivalentAwoken.times;
 				let thisAwokenNum = effectiveAwokens.filter(ak=>ak==62).length;
 				if (thisAwokenNum == 0) continue;
 				const {attrs=[]} = memberData.getAttrsTypesWithWeapon(assistData) || {};
@@ -7306,13 +7362,11 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 	if (targetIcon = awokenEffectDom.querySelector(".awoken-icon[data-awoken-icon=\"126\"]")) {
 		const orbs = Array.from(targetIcon.parentElement.querySelectorAll(".orb-list .orb"));
 		//目前没有大觉醒
-		//const equivalentAwoken = equivalent_awoken.find(eak => eak.small === 78);
 		let count = new Array(orbs.length).fill(0);
 		for (let mi=0; mi < members.length; mi++) {
 			const memberData = members[mi];
 			const assistData = assists[mi];
 			let effectiveAwokens = memberData.effectiveAwokens(assistData);
-			//let thisAwokenNum = effectiveAwokens.filter(ak=>ak==equivalentAwoken.small).length + effectiveAwokens.filter(ak=>ak==equivalentAwoken.big).length * equivalentAwoken.times;
 			let thisAwokenNum = effectiveAwokens.filter(ak=>ak==126).length;
 			if (thisAwokenNum == 0) continue;
 			const {attrs=[]} = memberData.getAttrsTypesWithWeapon(assistData) || {};
@@ -7773,9 +7827,11 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 
 		reduceScales.push(getBadgeReduceScale(badge, void 0)); //添加徽章的盾
 
+		const teamSheildAwokenScale = (0.02 * awokenCountInTeam(team, 155, solo, teamsCount)); //全队普及式觉醒盾 //护额
+
 		const reduceAttrSeildAwokenScales = getAttrShieldAwokenReduceScales(team);
 		const reduceAttrRanges = getReduceRange(reduceScales);
-		const reduceAttrRangesWithShieldAwoken = getReduceRange([...reduceScales, ...reduceAttrSeildAwokenScales]);
+		const reduceAttrRangesWithShieldAwoken = getReduceRange([...reduceScales,teamSheildAwokenScale, ...reduceAttrSeildAwokenScales]);
 		//将所有范围平铺，然后选择盾最少那个作为基础盾值
 		const leastScale = reduceAttrRanges.flat().sort((a,b)=>a.scale-b.scale)[0];
 
