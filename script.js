@@ -26,7 +26,7 @@ const dataStructure = 6; //阵型输出数据的结构版本
 const cfgPrefix = "PADDF-"; //设置名称的前缀
 const className_displayNone = "display-none";
 const dataAttrName = "data-value"; //用于储存默认数据的属性名
-const isGuideMod = Boolean(Number(getQueryString("guide"))); //是否以图鉴模式启动
+const isGuideMod = getQueryString("guide", {type:"boolean"}); //是否以图鉴模式启动
 
 const svgNS = "http://www.w3.org/2000/svg"; //svg用的命名空间
 //用油猴扩展装上，把GM_xmlhttpRequest引入的脚本
@@ -35,12 +35,14 @@ const paddbPathPrefix = "/team/"; //PADDB的获取队伍网址格式
 const uploadMessage = "Use PADDashFormation to read the Team URL and restore correct team for ID > 9934.\nhttps://github.com/Mapaler/PADDashFormation";
 
 if ('serviceWorker' in navigator) {
-	navigator.serviceWorker.register('service-worker.js', {scope: './'})
-	.then(function(registration) {
-		console.debug('service worker 注册成功',registration);
-	}).catch(function(error) {
-		console.error('servcie worker 注册失败',error);
-	});
+	navigator.serviceWorker
+	.register('service-worker.js', {scope: './'})
+	.then(registration=>
+		console.debug('service worker 注册成功')
+	)
+	.catch(error=>
+		console.error('servcie worker 注册失败',error)
+	);
 } else {
 	console.error('浏览器不支持 servcie worker');
 }
@@ -2198,7 +2200,7 @@ function reloadFormationData(event) {
 	
 	if (!editingTarget && isGuideMod) editingTarget = [0,0,0];
 	if (editingTarget) {
-		const mid = event?.state?.mid ?? parseInt(getQueryString("id"), 10);
+		const mid = event?.state?.mid ?? getQueryString("id", {type: "integer"});
 		const searchArr = event?.state?.searchArr ?? (str=>{
 			try {
 				const obj = JSON.parse(str);

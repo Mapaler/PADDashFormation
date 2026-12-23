@@ -40,16 +40,29 @@ function getCardLevelRange(level, maxLevel = 99, limitBreakIncr = false) {
 	}
 }
 //获取URL参数
-function getQueryString(name, inputURL = document.location) {
-	const url = new URL(inputURL);
-	if (!Array.isArray(name)) name = [name];
+function getQueryString(name, { type, url = globalThis.location }) {
+	const _url = new URL(url);
+	const _name = [name].flat();
 	//可以以数组形式传递 name 的多个别名，比如 getQueryString(["l","lang"])
 	let value;
-	for (let index = 0; index < name.length; index++) {
-		value = url.searchParams.get(name[index]);
+	for (let index = 0; index < _name.length; index++) {
+		value = _url.searchParams.get(_name[index]);
 		if (value) break;
 	}
-	return value;
+	switch (type) {
+		case "number":
+			return Number(value);
+		case "int":
+		case "integer":
+			return parseInt(value,10);
+		case "bool":
+		case "boolean":
+			return Boolean(Number(value));
+		case "string":
+			return String(value);
+		default:
+			return value;
+	}
 }
 
 const localStorage_getBoolean = function(name, defaultValue = false) {

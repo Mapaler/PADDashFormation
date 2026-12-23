@@ -1781,11 +1781,11 @@ const cachesMap = new Map([
 	],
 	[
 		"script-universal_function.js",
-		"b3ac5b64d6c29bbd"
+		"55be6d082cc76a58"
 	],
 	[
 		"script.js",
-		"241aa29c239853a7"
+		"e3e97b9fd7c66f01"
 	],
 	[
 		"solo.html",
