@@ -1769,13 +1769,13 @@ function henshinBase(cardid, firstId)
 }
 //计算卡片队长技+C
 function getSkillAddCombo(card) {
-	const searchTypeArray = [192, 194, 206, 209, 210, 219, 220, 235, 271, 280];
+	const searchTypeArray = [192, 194, 206, 209, 210, 219, 220, 235, 271, 280, 285];
 	const skills = getCardLeaderSkills(card, searchTypeArray);
 	return skills.map(skill=>{
 		switch (skill.type) {
 			case 192:
 			case 194:
-			case 271: case 280:
+			case 271: case 280: case 285:
 				return skill.params[3] ?? 0;
 			case 206:
 				return skill.params[6] ?? 0;
@@ -1795,7 +1795,7 @@ function getSkillAddCombo(card) {
 }
 //计算卡片队长技追打
 function getSkillFixedDamage(card) {
-	const searchTypeArray = [199, 200, 201, 223, 235, 271, 280];
+	const searchTypeArray = [199, 200, 201, 223, 235, 271, 280, 285];
 	const skills = getCardLeaderSkills(card, searchTypeArray);
 	return skills.map(skill=>{
 		switch (skill.type) {
@@ -1808,7 +1808,7 @@ function getSkillFixedDamage(card) {
 				return skill.params[1] ?? 0;
 			case 235:
 				return skill.params[6] ?? 0;
-			case 271: case 280:
+			case 271: case 280: case 285:
 				return skill.params[4] ?? 0;
 			default:
 				return 0;

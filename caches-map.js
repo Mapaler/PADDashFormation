@@ -1785,7 +1785,7 @@ const cachesMap = new Map([
 	],
 	[
 		"script-universal_function.js",
-		"20d9424601b250cf"
+		"5d1b8040980f03d6"
 	],
 	[
 		"script.js",
@@ -1805,7 +1805,7 @@ const cachesMap = new Map([
 	],
 	[
 		"style.css",
-		"4e357cef62da92a5"
+		"ba03d958b5eb5e7a"
 	],
 	[
 		"temp.js",

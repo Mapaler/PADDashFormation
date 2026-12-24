@@ -498,7 +498,7 @@ body.block-width-7 .formation-box{
 		grid-column: 2;
 	}
 	body:not(.side-mode) .team-awoken-effect {
-		grid-row: span 3;
+		grid-row: span 4;
 	}
 	body:not(.side-mode) .team-awoken {
 		grid-row: span 3;
