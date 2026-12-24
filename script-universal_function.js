@@ -40,7 +40,7 @@ function getCardLevelRange(level, maxLevel = 99, limitBreakIncr = false) {
 	}
 }
 //获取URL参数
-function getQueryString(name, { type, url = globalThis.location }) {
+function getQueryString(name, { type, url = globalThis.location } = { }) {
 	const _url = new URL(url);
 	const _name = [name].flat();
 	//可以以数组形式传递 name 的多个别名，比如 getQueryString(["l","lang"])
