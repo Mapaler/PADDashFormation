@@ -2,25 +2,25 @@
 	{
 		"code": "ja",
 		"ckey": {
-			"card": "55d1b0f819a5bbd9505e73aa566bc7bb",
-			"skill": "96ee04467ee0ecdac4487d259a6f8bbd"
+			"card": "1a4b0e3d1f4c2b5e84beb0d8c251e9f4",
+			"skill": "31db35bf2c2316bfc9ef5f7b1b3067ec"
 		},
-		"updateTime": 1797933577216
+		"updateTime": 1798112361690
 	},
 	{
 		"code": "en",
 		"ckey": {
-			"card": "4628a3b80c0675f0b65cb0cdbbcdcc1c",
-			"skill": "22041dfe1e4371866588a38afda45f68"
+			"card": "9a2718299f96ced3a82aedea7a909699",
+			"skill": "411b8534219de5577d7ca7c2c7e034eb"
 		},
-		"updateTime": 1797595176112
+		"updateTime": 1798112361690
 	},
 	{
 		"code": "ko",
 		"ckey": {
-			"card": "2f0afdc22237885aee325a4ec103b526",
-			"skill": "3e34d47884b55fd2428c6bf5e16de42e"
+			"card": "7d56018b45530a735be3f60059372f5b",
+			"skill": "381b13fb29e11fb75ba67ee4ea08fc25"
 		},
-		"updateTime": 1797595176112
+		"updateTime": 1798112361690
 	}
 ]

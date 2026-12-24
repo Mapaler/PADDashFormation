@@ -577,7 +577,11 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ja/CARDS_145.PNG",
-		"f5febba03a268c3c"
+		"ecfa9e4c798530d0"
+	],
+	[
+		"images/cards_ja/CARDS_146.PNG",
+		"596674f28265b2be"
 	],
 	[
 		"images/cards_en/CARDS_001.PNG",
@@ -1125,7 +1129,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_137.PNG",
-		"d1f781e56254a5f3"
+		"c68def5379560427"
 	],
 	[
 		"images/cards_en/CARDS_138.PNG",
@@ -1149,7 +1153,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_en/CARDS_143.PNG",
-		"267fc5d3c1b58ed2"
+		"9bae4b8d6cc660bc"
 	],
 	[
 		"images/cards_en/CARDS_144.PNG",
@@ -1705,7 +1709,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_137.PNG",
-		"d1f781e56254a5f3"
+		"c68def5379560427"
 	],
 	[
 		"images/cards_ko/CARDS_138.PNG",
@@ -1729,7 +1733,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/cards_ko/CARDS_143.PNG",
-		"267fc5d3c1b58ed2"
+		"9bae4b8d6cc660bc"
 	],
 	[
 		"images/cards_ko/CARDS_144.PNG",
@@ -1773,19 +1777,19 @@ const cachesMap = new Map([
 	],
 	[
 		"script-json_data.js",
-		"339c67ca28c4f5ee"
+		"18cf334b0c7f3567"
 	],
 	[
 		"script-skill-parser.js",
-		"de444a7b8bd2ce6c"
+		"89dee8160030a0ec"
 	],
 	[
 		"script-universal_function.js",
-		"55be6d082cc76a58"
+		"20d9424601b250cf"
 	],
 	[
 		"script.js",
-		"e3e97b9fd7c66f01"
+		"c3c7a34033c0103e"
 	],
 	[
 		"solo.html",
@@ -1797,7 +1801,7 @@ const cachesMap = new Map([
 	],
 	[
 		"style-monsterimages.css",
-		"cd3f106f8810999b"
+		"c8ffe6b7221540f5"
 	],
 	[
 		"style.css",
@@ -1845,7 +1849,7 @@ const cachesMap = new Map([
 	],
 	[
 		"languages/zh-hans.js",
-		"52174eb681fd1da4"
+		"6118c545184e8cc2"
 	],
 	[
 		"languages/zh-hant.css",
@@ -1853,7 +1857,7 @@ const cachesMap = new Map([
 	],
 	[
 		"languages/zh-hant.js",
-		"930791caae57ed21"
+		"673e542ca17e8fd3"
 	],
 	[
 		"images/attrs.png",
@@ -1877,7 +1881,7 @@ const cachesMap = new Map([
 	],
 	[
 		"images/badge.png",
-		"dcada4fd870a1d0b"
+		"d2472d36c9a7aad9"
 	],
 	[
 		"images/brown-button.svg",

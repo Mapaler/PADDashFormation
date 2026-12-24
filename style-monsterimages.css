@@ -1677,6 +1677,8 @@
 	[data-badge-icon='107'],
 	[data-badge-icon='108'],
 	[data-badge-icon='112'],
+	[data-badge-icon='130'],
+	[data-badge-icon='131'],
 ){
 	background-position-y: calc(var(--badge-height) * -1);
 }

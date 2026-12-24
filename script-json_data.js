@@ -506,12 +506,19 @@ let localTranslating = {
 			[145]: tp`${'icon'}Hopeful Soul`,
 			[146]: tp`${'icon'}Brave Soul`,
 			[147]: tp`${'icon'}Lucky Soul`,
-			[148]: tp`${'icon'}Remove Assist Resistance`,
-			[149]: tp`${'icon'}Fire Colume`,
-			[150]: tp`${'icon'}Water Colume`,
-			[151]: tp`${'icon'}Wood Colume`,
-			[152]: tp`${'icon'}Light Colume`,
-			[153]: tp`${'icon'}Dark Colume`,
+			[148]: tp`${'icon'}Assist Void Resistance`,
+			[149]: tp`${'icon'}Fire Column Attack`,
+			[150]: tp`${'icon'}Water Column Attack`,
+			[151]: tp`${'icon'}Wood Column Attack`,
+			[152]: tp`${'icon'}Light Column Attack`,
+			[153]: tp`${'icon'}Dark Column Attack`,
+			[154]: tp`${'icon'}Shuriken`,
+			[155]: tp`${'icon'}Headband`,
+			[156]: tp`${'icon'}Fire Unmatchable Resistance`,
+			[157]: tp`${'icon'}Water Unmatchable Resistance`,
+			[158]: tp`${'icon'}Wood Unmatchable Resistance`,
+			[159]: tp`${'icon'}Light Unmatchable Resistance`,
+			[160]: tp`${'icon'}Dark Unmatchable Resistance`,
 		}
 	},
 };
@@ -649,6 +656,7 @@ const official_badge_sorting = [ //20是没有启用的全属性徽章，现在�
 	100,101,102,104,105,106,107,108,109,
 	110,111,112,113,114,115,116,117,
 	118,119,120,121,122,123,124,125,126,127,128,129,
+	130,131,
 ]
 //官方的觉醒排列顺序
 const official_awoken_sorting = [
@@ -4200,14 +4208,14 @@ const specialSearchFunctions = (function() {
 				},
 				{name:"Awakening active",otLangName:{chs:"激活觉醒",cht:""},
 					function:cards=>{
-						const searchTypeArray = [271];
+						const searchTypeArray = [271, 285];
 						return cards.filter(card=>{
 							const skill = getCardLeaderSkill(card, searchTypeArray);
 							return skill;
 						});
 					},
 					addition:card=>{
-						const searchTypeArray = [271];
+						const searchTypeArray = [271, 285];
 						const skill = getCardLeaderSkill(card, searchTypeArray);
 						if (!skill) return;
 						const sk = skill.params;

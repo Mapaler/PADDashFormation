@@ -7880,26 +7880,32 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 				case 123: return member.card.attrs.includes(Attributes.Light) ? 1.80 : 1; //光方块
 				case 124: return member.card.attrs.includes(Attributes.Wood) ? 1.80 : 1; //木梅花
 
-				case 24: case 79: return member.card.collabId === 92 ? 1.15 : 1; //英雄学院徽章
-				case 25: return member.card.gachaIds.includes(1) ? 1.15 : 1; //画师桶，1号徽章
-				case 26: case 53: return member.card.collabId === 107 ? 1.15 : 1; //高达徽章
+				case 24: return member.card.collabId === 92 ? 1.15 : 1; //英雄学院徽章
+				case 79: return member.card.collabId === 92 ? 1.30 : 1; //英雄学院徽章+
+				case 25: return member.card.gachaIds.includes(1) ? 1.15 : 1; //画师桶
+				case 26: return member.card.collabId === 107 ? 1.15 : 1; //高达徽章
+				case 53: return member.card.collabId === 107 ? 1.30 : 1; //高达徽章+
 				case 27: return member.card.collabId === 112 ? 1.15 : 1; //转生成为史莱姆
 				case 28: return member.card.collabId === 110 ? 1.15 : 1; //电击文库Index
 				case 29: return member.card.collabId === 102 ? 1.15 : 1; //奥特曼
 				case 30: return member.card.gachaIds.includes(6) ? 1.15 : 1; //花嫁
 				case 65: return member.card.gachaIds.includes(6) ? 1.30 : 1; //花嫁+
-				case 31: case 103: return member.card.collabId === 113 ? 1.15 : 1; //叛逆的鲁鲁修
+				case 31: return member.card.collabId === 113 ? 1.15 : 1; //叛逆的鲁鲁修
+				case 103: return member.card.collabId === 113 ? 1.30 : 1; //叛逆的鲁鲁修+
 				case 15: return member.card.collabId === 96 ? 1.15 : 1; //漫威
 				case 16: return member.card.gachaIds.includes(9) ? 1.15 : 1; //泳装
 				case 70: return member.card.gachaIds.includes(9) ? 1.30 : 1; //泳装+
 				case 32: return [21, 61].includes(member.card.collabId) ? 1.15 : 1; //怪物猎人
-				case 33: case 76: return member.card.collabId === 27 ? 1.15 : 1; //三丽鸥
+				case 33: return member.card.collabId === 27 ? 1.15 : 1; //三丽鸥
+				case 76: return member.card.collabId === 27 ? 1.30 : 1; //三丽鸥+
 				case 34: return member.card.collabId === 97 ? 1.15 : 1; //咒术回战
 				case 35: return member.card.gachaIds.includes(11) ? 1.15 : 1; //万圣节
 				case 75: return member.card.gachaIds.includes(11) ? 1.30 : 1; //万圣节+
-				case 36: case 77: return member.card.collabId === 114 ? 1.15 : 1; //数码宝贝
+				case 36: return member.card.collabId === 114 ? 1.15 : 1; //数码宝贝
+				case 77: return member.card.collabId === 114 ? 1.30 : 1; //数码宝贝+
 				case 37: return member.card.collabId === 90 ? 1.15 : 1; //diss你
-				case 38: case 62: return member.card.collabId === 1 ? 1.15 : 1; //GungHo本家
+				case 38: return member.card.collabId === 1 ? 1.15 : 1; //GungHo本家
+				case 62: return member.card.collabId === 1 ? 1.30 : 1; //GungHo本家
 				case 39: return member.card.collabId === 115 ? 1.15 : 1; //周刊少年Magazine
 				case 40: return member.card.gachaIds.includes(12) ? 1.15 : 1; //圣诞节
 				case 78: return member.card.gachaIds.includes(12) ? 1.30 : 1; //圣诞节+
@@ -7917,29 +7923,43 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 				case 51: return member.card.gachaIds.includes(14) ? 1.15 : 1; //女子桶
 				case 52: return member.card.gachaIds.includes(2) ? 1.15 : 1; //情人节
 				case 83: return member.card.gachaIds.includes(2) ? 1.30 : 1; //情人节+
-				case 54: case 55: return member.card.collabId === 117 ? 1.15 : 1; //排球少年
+				case 54: return member.card.collabId === 117 ? 1.15 : 1; //排球少年
+				case 55: return member.card.collabId === 117 ? 1.30 : 1; //排球少年+
 				case 56: return member.card.gachaIds.includes(3) ? 1.15 : 1; //新学期(学园)
 				case 57: return member.card.gachaIds.includes(3) ? 1.30 : 1; //新学期(学园)+
-				case 58: case 59: return member.card.collabId === 118 ? 1.15 : 1; //柯南
+				case 58: return member.card.collabId === 118 ? 1.15 : 1; //柯南
+				case 59: return member.card.collabId === 118 ? 1.15 : 1; //柯南+
 				case 60: return member.card.gachaIds.includes(4) ? 1.15 : 1; //纺星精灵(花朵拟人)
 				case 61: return member.card.gachaIds.includes(4) ? 1.30 : 1; //纺星精灵(花朵拟人)+
-				case 63: case 64: return member.card.gachaIds.includes(15) ? 1.15 : 1; //女仆管家
-				case 66: case 67: return member.card.gachaIds.includes(13) ? 1.15 : 1; //酒桶
-				case 68: case 69: return member.card.gachaIds.includes(8) ? 1.15 : 1; //龙契士&龙唤士桶(对桶外合作id不生效)
-				case 71: case 72: return member.card.collabId === 93 ? 1.15 : 1; //鬼灭之刃
-				case 73: case 74: return member.card.collabId === 120 ? 1.15 : 1; //怪兽8号
-				case 81: case 82: return member.card.collabId === 121 ? 1.15 : 1; //RE:0
-				case 84: case 85: return member.card.collabId === 122 ? 1.15 : 1; //葬送的芙莉莲
+				case 63: return member.card.gachaIds.includes(15) ? 1.15 : 1; //女仆管家
+				case 64: return member.card.gachaIds.includes(15) ? 1.30 : 1; //女仆管家+
+				case 66: return member.card.gachaIds.includes(13) ? 1.15 : 1; //酒桶
+				case 67: return member.card.gachaIds.includes(13) ? 1.30 : 1; //酒桶+
+				case 68: return member.card.gachaIds.includes(8) ? 1.15 : 1; //龙契士&龙唤士桶(对桶外合作id不生效)
+				case 69: return member.card.gachaIds.includes(8) ? 1.30 : 1; //龙契士&龙唤士桶(对桶外合作id不生效)+
+				case 71: return member.card.collabId === 93 ? 1.15 : 1; //鬼灭之刃
+				case 72: return member.card.collabId === 93 ? 1.30 : 1; //鬼灭之刃+
+				case 73: return member.card.collabId === 120 ? 1.15 : 1; //怪兽8号
+				case 74: return member.card.collabId === 120 ? 1.30 : 1; //怪兽8号+
+				case 81: return member.card.collabId === 121 ? 1.15 : 1; //RE:0
+				case 82: return member.card.collabId === 121 ? 1.30 : 1; //RE:0+
+				case 84: return member.card.collabId === 122 ? 1.15 : 1; //葬送的芙莉莲
+				case 85: return member.card.collabId === 122 ? 1.30 : 1; //葬送的芙莉莲+
 				case 91: return member.card.gachaIds.includes(10) ? 1.15 : 1; //大罪龙与钥匙之勇者
 				case 92: return member.card.gachaIds.includes(10) ? 1.30 : 1; //大罪龙与钥匙之勇者+
-				case 93: case 94: return member.card.collabId === 41 ? 1.15 : 1; //迷你角色
+				case 93: return member.card.collabId === 41 ? 1.15 : 1; //迷你角色
+				case 94: return member.card.collabId === 41 ? 1.30 : 1; //迷你角色+
 				case 96: return member.card.gachaIds.includes(5)  ? 1.15 : 1; //式神使与妖
 				case 97: return member.card.gachaIds.includes(5)  ? 1.30 : 1; //式神使与妖+
-				case 98: case 99: return member.card.collabId === 75  ? 1.15 : 1; //银魂
-				case 107: case 108: return member.card.collabId === 52  ? 1.15 : 1; //死神
+				case 98: return member.card.collabId === 75  ? 1.15 : 1; //银魂
+				case 99: return member.card.collabId === 75  ? 1.30 : 1; //银魂+
+				case 107: return member.card.collabId === 52  ? 1.15 : 1; //死神
+				case 108: return member.card.collabId === 52  ? 1.30 : 1; //死神+
 				case 112: return member.card.collabId === 123  ? 1.30 : 1; //偶像大师
 				case 125: return member.card.gachaIds.includes(16) ? 1.15 : 1; //精灵术士&炼金术
 				case 126: return member.card.gachaIds.includes(16) ? 1.30 : 1; //精灵术士&炼金术+
+				case 130: return member.card.collabId === 126  ? 1.15 : 1; //火影忍者
+				case 131: return member.card.collabId === 126  ? 1.30 : 1; //火影忍者+
 				default: return 1;
 			}
 		}
