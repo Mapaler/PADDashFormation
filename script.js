@@ -6877,7 +6877,9 @@ function refreshTeamAwokenEfeect(awokenEffectDom, team, ti, option) {
 						}
 					});
 				}
-				thisAwokenNum = effectiveAwokens.filter(ak=>ak==equivalentAwoken.small).length + effectiveAwokens.filter(ak=>ak==equivalentAwoken.big).length * equivalentAwoken.times;
+				thisAwokenNum = effectiveAwokens.filter(ak=>ak==equivalentAwoken.small).length + //小防绑
+				effectiveAwokens.filter(ak=>ak==equivalentAwoken.big).length * equivalentAwoken.times + //大防绑
+				effectiveAwokens.filter(ak=>ak==155).length * 2; //护额
 			}
 			teamFlagsMembers[mi].setAttribute(dataAttrName, Math.round(Math.min(thisAwokenNum/2,1)*100));
 		}
@@ -7432,7 +7434,8 @@ function highlightAwokenMember(event, teamIndex) {
 	const teamBox = formationBox.querySelector(`.teams .team-bigbox:nth-of-type(${teamIndex+1})`);
 	if (!teamBox) return; //没有目标队伍就退出
 	const icon = this;
-	const akId = (icon=>{
+	const akIds = [];
+	const defaultId = (icon=>{
 		if (Number.isInteger(icon)) {
 			return icon;
 		} else if (icon instanceof HTMLElement && icon.hasAttribute("data-awoken-icon")) {
@@ -7453,7 +7456,31 @@ function highlightAwokenMember(event, teamIndex) {
 			throw new TypeError("输入的不是 整数 或者含 data-awoken-icon 的 HTML 元素");
 		}
 	})(icon);
-	const eqak = equivalent_awoken.find(obj=>akId === obj.big || akId === obj.small);
+	if (typeof defaultId === "number") {
+		akIds.push(defaultId);
+		switch (defaultId) {
+			case 2: case 52: { //防绑
+				akIds.push(155); //护额
+				break;
+			}
+			case 21: case 56: { //SB
+				akIds.push(145); //希望之魂
+				break;
+			}
+			case 19: case 53: { //手指
+				akIds.push(145); //命运之魂
+				break;
+			}
+			case 28: { //SX
+				akIds.push(146); //勇气之魂
+				break;
+			}
+		}
+	}
+
+	const eqak = equivalent_awoken.find(obj=>defaultId === obj.big || defaultId === obj.small);
+	if (eqak)
+		akIds.push(eqak.big, eqak.small);
 
 	const awokenFindArea = [], //搜索觉醒ID的区域
 			forceArea = []; //强制高亮的区域
@@ -7489,10 +7516,11 @@ function highlightAwokenMember(event, teamIndex) {
 		}
 	}
 	
+	akIds.distinct(); //去重
 	const akIcons = awokenFindArea.flatMap(node=>Array.from(node.querySelectorAll(".awoken-icon")));
 	akIcons.filter(icon=>{
 		const iconId = parseInt(icon?.dataset?.awokenIcon, 10);
-		return eqak ? (iconId === eqak.big || iconId === eqak.small) : iconId === akId;
+		return akIds.includes(iconId);
 	})
 	.forEach(icon=>icon.classList.add("hightlight"));
 

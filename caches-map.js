@@ -1789,7 +1789,7 @@ const cachesMap = new Map([
 	],
 	[
 		"script.js",
-		"c3c7a34033c0103e"
+		"c4e1f0d9cba37f7a"
 	],
 	[
 		"solo.html",
