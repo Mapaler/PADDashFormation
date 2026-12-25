@@ -1789,7 +1789,7 @@ const cachesMap = new Map([
 	],
 	[
 		"script.js",
-		"c4e1f0d9cba37f7a"
+		"9a5300bcc4edfbe3"
 	],
 	[
 		"solo.html",
@@ -1845,7 +1845,7 @@ const cachesMap = new Map([
 	],
 	[
 		"languages/zh-hans.css",
-		"880493dc0baa7a4e"
+		"5c457ed78440a670"
 	],
 	[
 		"languages/zh-hans.js",
@@ -1853,7 +1853,7 @@ const cachesMap = new Map([
 	],
 	[
 		"languages/zh-hant.css",
-		"d0b4602f07a4a9be"
+		"548bd9c0adb5c812"
 	],
 	[
 		"languages/zh-hant.js",

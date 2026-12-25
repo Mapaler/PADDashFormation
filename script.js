@@ -7858,10 +7858,11 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 		reduceScales.push(getBadgeReduceScale(badge, void 0)); //添加徽章的盾
 
 		const teamSheildAwokenScale = (0.02 * awokenCountInTeam(team, 155, solo, teamsCount)); //全队普及式觉醒盾 //护额
+		reduceScales.push(new ShieldReduce(teamSheildAwokenScale));
 
 		const reduceAttrSeildAwokenScales = getAttrShieldAwokenReduceScales(team);
-		const reduceAttrRanges = getReduceRange(reduceScales);
-		const reduceAttrRangesWithShieldAwoken = getReduceRange([...reduceScales,teamSheildAwokenScale, ...reduceAttrSeildAwokenScales]);
+		const reduceAttrRanges = getReduceRange([...reduceScales]);
+		const reduceAttrRangesWithShieldAwoken = getReduceRange([...reduceScales, ...reduceAttrSeildAwokenScales]);
 		//将所有范围平铺，然后选择盾最少那个作为基础盾值
 		const leastScale = reduceAttrRanges.flat().sort((a,b)=>a.scale-b.scale)[0];
 
@@ -7879,6 +7880,7 @@ function refreshTeamTotalHP(totalDom, team, teamIdx) {
 		}
 
 		const totalReduce = leastScale.scale;
+		console.debug(teamSheildAwokenScale, totalReduce);
 
 		const teamHPArr = countTeamHp(team, leader1id, leader2id, solo);
 		const teamHPNoAwokenArr = countTeamHp(team, leader1id, leader2id, solo, true);
