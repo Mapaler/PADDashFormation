@@ -2033,15 +2033,15 @@ const cachesMap = new Map([
 	],
 	[
 		"library/copy-libs.js",
-		"65c2a160d3efb689"
+		"bf04be6e396f0344"
 	],
 	[
 		"library/core-js.min.js",
-		"9c2fea332b6d7075"
+		"4dfaca6edd298434"
 	],
 	[
 		"library/html2canvas.min.js",
-		"d3238db1df741c5b"
+		"94ce9787a4e0ecd2"
 	],
 	[
 		"library/zxing.umd.min.js",
